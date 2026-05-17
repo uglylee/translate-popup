@@ -1,0 +1,9 @@
+{
+    "hover_translation": false,
+    "hover_delay_ms": 50,
+    "hover_hotkey": "alt",
+    "hover_require_hotkey": false,
+    "translator_engine": "ollama",
+    "ollama_model": "qwen2.5:0.5b",
+    "ollama_host": "http://localhost:11434"
+}
